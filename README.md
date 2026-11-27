@@ -3,6 +3,7 @@
 **Asignatura:** Programación de Sistemas.
 **Estudiante:** Liannah Maria Perez Perez.
 **Carrera:** Ciencias de la Computación, tercer año.
+**Nota:** 5
 
 ## Objetivo
 
